@@ -1,9 +1,9 @@
 # EasyStamp promotional website
 
-Static GitHub Pages website for EasyStamp 1.0.6.
+Static GitHub Pages website for EasyStamp 1.0.7.
 
 Published site: https://cybereun.github.io/EasyStamp/
-Download: https://github.com/cybereun/EasyStamp/releases/latest/download/EasyStamp-Setup-1.0.6.exe
+Download: https://github.com/cybereun/EasyStamp/releases/latest/download/EasyStamp-Setup-1.0.7.exe
 
 - `index.html`, `styles.css`, `script.js`: Korean product landing page.
 - `assets/app-*.webp` and `print-preview.webp`: real EasyStamp 1.0.6 UI captures.
